@@ -246,6 +246,9 @@ export default {
                         No crash triggers or random trigger abuse
                     </p>
                     <p>
+                        Levels Must Be Under 1 Minute (If Over 1 Minute It Requires Much Higher Quality To Be Placed. And If Over 2 Minutes It Can't Be Placed At All)
+                    </p>
+                    <p>
                         No rated levels or 2 player levels
                     </p>
                     <p>

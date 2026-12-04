@@ -6,9 +6,15 @@
     "chickadeeinc"
   ],
   "verifier": "chickadeeinc",
-  "verification": "",
+  "verification": "https://youtu.be/8VbR5ylHQOA?si=pk42ne4bGglA04i4",
   "rating": "epic",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "astroraiden",
+      "percent": 100,
+      "link": "ytlink"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": 126421934,
-  "name": "Thigh Highs Chall",
+  "name": "Thigh Highs Chall ⭐",
   "author": "chickadeeinc",
   "creators": [
     "chickadeeinc"
@@ -10,5 +10,31 @@
   "rating": "epic",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "CruxCrusafix",
+      "percent": 100,
+      "link": "ytlink"
+    },
+    {
+      "user": "NotHereGD",
+      "percent": 100,
+      "link": "ytlink"
+    },
+    {
+      "user": "CyrryGD",
+      "percent": 100,
+      "link": "https://youtu.be/uFZG45oQ0U4?si=Ryagy0uhfTL8mxxO"
+    },
+    {
+      "user": "Maulr",
+      "percent": 100,
+      "link": "https://youtu.be/k6arIijoJhU?si=PIfA0d-4naGjj4Zt"
+    },
+    {
+      "user": "Masketified",
+      "percent": 100,
+      "link": "https://medal.tv/games/geometry-dash/clips/lUhtEaWTsOHS6OJG6?invite=cr-MSx6VUssNDkxNTc5MTg2"
+    }
+  ]
 }

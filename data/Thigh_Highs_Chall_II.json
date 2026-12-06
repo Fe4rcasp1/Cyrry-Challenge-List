@@ -10,5 +10,24 @@
   "rating": "epic",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "Maulr",
+      "link": "https://youtu.be/oAm3hLbAQlU?si=ckeGPJff_Ch4-85Q",
+      "percent": 100,
+      "hz": 240
+    },
+    {
+      "user": "CyrryGD",
+      "link": "https://youtu.be/HKmifBzB8bk?si=UbDpUeI4exp_nclg",
+      "percent": 100,
+      "hz": 240
+    },
+    {
+      "user": "Masketified",
+      "link": "https://medal.tv/games/geometry-dash/clips/lUhOGLmXy4dPEKu_k?invite=cr-MSxmb1gsNDkxNTc5MTg2",
+      "percent": 100,
+      "hz": 240
+    }
+  ]
 }

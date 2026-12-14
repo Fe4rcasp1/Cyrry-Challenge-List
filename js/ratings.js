@@ -14,6 +14,6 @@ export function getLevelRating(level, isPlatformer = false) {
 }
 
 // Rank-based ratings supplied by the separate Impossible CCL project.
-export const impossibleRatings = ["rate","rate","rate","featured","rate","featured","featured","epic","featured","rate","epic","featured","featured","legendary","featured","epic","epic","epic","epic","featured","featured","epic","featured","legendary","legendary","legendary","legendary","featured","featured","featured","mythic","rate","featured","featured","featured","epic","legendary"];
+export const impossibleRatings = ["mythic","rate","rate","featured","rate","featured","featured","epic","featured","rate","epic","featured","featured","legendary","featured","epic","epic","epic","epic","featured","featured","epic","featured","legendary","legendary","legendary","legendary","featured","featured","featured","mythic","rate","featured","featured","featured","epic","legendary"];
 export const impossiblePlatformerRatings = ["featured","rate"];
 export function getImpossibleRating(index, platformer=false){return (platformer?impossiblePlatformerRatings:impossibleRatings)[index]||null;}

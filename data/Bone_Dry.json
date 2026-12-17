@@ -10,5 +10,12 @@
   "rating": "epic",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "jellifest",
+      "link": "https://youtu.be/S9ozIbH6pTM?si=dRP1XNpesk2yIy7L",
+      "percent": 100,
+      "hz": 240
+    }
+  ]
 }

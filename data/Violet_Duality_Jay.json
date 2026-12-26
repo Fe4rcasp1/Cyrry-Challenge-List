@@ -10,5 +10,12 @@
   "rating": "mythic",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "CyrryGD",
+      "percent": 100,
+      "link": "https://youtu.be/G44PVjqLIpc?si=IpQar1KL6Xarp20g",
+      "enjoyment": 10
+    }
+  ]
 }

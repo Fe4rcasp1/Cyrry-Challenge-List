@@ -1,12 +1,14 @@
 {
-    "id": 116307245 ,
-    "name": "11k",
-    "author": "ZinkZys",
-    "creators": ["ZinkZys"],
-    "verifier": "ZinkZys",
-    "verification": "https://youtu.be/IWIS2jjC4A4?si=D5YHcMnKNshfQvdC",
-    "percentToQualify": "100",
-    "enjoyment": "N/A",
-    "records": [
-    ]
+  "id": 116307245,
+  "name": "11k",
+  "author": "ZinkZys",
+  "creators": [
+    "ZinkZys"
+  ],
+  "verifier": "ZinkZys",
+  "verification": "https://youtu.be/IWIS2jjC4A4?si=D5YHcMnKNshfQvdC",
+  "rating": "legendary",
+  "percentToQualify": "100",
+  "enjoyment": "N/A",
+  "records": []
 }

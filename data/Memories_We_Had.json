@@ -1,11 +1,14 @@
 {
-    "id": 129908891,
-    "name": "memories we had",
-    "author": "ZinkZys",
-    "creators": ["ZinkZys"],
-    "verifier": "Gamerboy245190",
-    "verification": "https://youtu.be/c1bwj-kxRgY?si=3Zx-WCtO0NoXCIul",
-    "percentToQualify": "100",
-    "enjoyment": "N/A",
-    "records": []
+  "id": 129908891,
+  "name": "memories we had",
+  "author": "ZinkZys",
+  "creators": [
+    "ZinkZys"
+  ],
+  "verifier": "Gamerboy245190",
+  "verification": "https://youtu.be/c1bwj-kxRgY?si=3Zx-WCtO0NoXCIul",
+  "rating": "mythic",
+  "percentToQualify": "100",
+  "enjoyment": "N/A",
+  "records": []
 }

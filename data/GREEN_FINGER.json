@@ -10,5 +10,11 @@
   "rating": "rate",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "ZinkZys",
+      "percent": 100,
+      "link": "https://medal.tv/games/geometry-dash/clips/1C4YEoBUX03o3OZ-x0m?invite=cr-MSx4VUIsNDgwODQ1MDQx"
+    }
+  ]
 }

@@ -10,5 +10,11 @@
   "rating": "rate",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "kenogdd",
+      "percent": 100,
+      "link": "https://medal.tv/games/geometry-dash/clips/1C6vMUotUICy7PB1Ew8?invite=cr-MSxKYVMsODAwODM2NTIx"
+    }
+  ]
 }

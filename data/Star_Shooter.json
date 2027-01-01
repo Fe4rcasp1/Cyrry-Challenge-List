@@ -1,11 +1,20 @@
 {
-    "id": 131033888,
-    "name": "star shooter",
-    "author": "ZinkZys",
-    "creators": ["ZinkZys"],
-    "verifier": "Loopelino",
-    "verification": "https://youtu.be/bi5_Ghh18tE",
-    "percentToQualify": "100",
-    "enjoyment": "N/A",
-    "records": []
+  "id": 131033888,
+  "name": "star shooter",
+  "author": "ZinkZys",
+  "creators": [
+    "ZinkZys"
+  ],
+  "verifier": "Loopelino",
+  "verification": "https://youtu.be/bi5_Ghh18tE",
+  "percentToQualify": "100",
+  "enjoyment": "N/A",
+  "records": [
+    {
+      "user": "ZinkZys",
+      "link": "https://medal.tv/games/geometry-dash/clips/1C6IQLf6xwiQ6C3S1WK?invite=cr-MSxFTHMsNDgwODQ1MDQx",
+      "percent": 100,
+      "hz": 240
+    }
+  ]
 }

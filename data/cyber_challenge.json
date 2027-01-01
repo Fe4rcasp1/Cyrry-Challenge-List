@@ -10,5 +10,11 @@
   "rating": "epic",
   "percentToQualify": "100",
   "enjoyment": "N/A",
-  "records": []
+  "records": [
+    {
+      "user": "kenogdd",
+      "percent": 100,
+      "link": "https://medal.tv/games/geometry-dash/clips/1C8cPr37TDC1bulns1H?invite=cr-MSwxUlQsODAwODM2NTIx"
+    }
+  ]
 }
